@@ -250168,6 +250168,36 @@
     "url": "https://openreview.net/forum?id=acQP99PU8y",
     "venue": "ICLR 2026"
   },
+  "openreview-acrp0wglpf": {
+    "abstract": "Supervised machine learning in high-energy physics (HEP) requires training on labeled simulations of particle collisions, which are known to be unfaithful to the underlying physics. This leads to significant inaccuracies and biases in the transfer of trained models to real data, limiting the power of deep learning methods. Self-supervised learning (SSL) is a promising alternative for pretraining directly on real, unlabeled data. However, existing techniques largely operate with inductive biases inspired by domains such as images and natural language. We propose RINO (**R**enormalization Group D**I**stillation with **NO** Labels), which, for the first time, exploits the fundamentally multi-scale renormalization group structure of high-energy *jet* formation as a physically grounded source of SSL views. We define teacher-student representations across energy scales using different levels of hierarchical clustering, aligned via DINO-style self-distillation. To mirror the background-dominated nature of real collider data, RINO pretrains exclusively on jets from quantum chromodynamics (QCD) processes and is evaluated on out-of-distribution (OOD) transfer to rare signal classes. In our controlled data-efficiency study, RINO matches fully supervised training on JetNet after finetuning on only 1\\% of the labeled data. With the full labeled dataset, RINO improves OOD classification accuracy on top-quark jets by 6.7\\% and, without retraining, improves AUC on unseen Higgs decay channels by 4.1\\% over the strongest SSL baseline. Scale-structure diagnostics reveal that DINO-style self-distillation permits our backbone to retain scale-dependent structure. Ablation studies show that this accounts for an 8.6\\% OOD accuracy gap with respect to alternative SSL paradigms such as SimCLR. Code is available at https://anonymous.4open.science/r/RINO-95DC/.",
+    "abstractLabel": "原文摘要",
+    "authors": [
+      "Zichun Hao",
+      "Raghav Kansal",
+      "Abhijith Gandrakota",
+      "Chang Sun",
+      "Haoyang Li",
+      "Zihan Zhao",
+      "Ngadiuba Jennifer",
+      "Javier Duarte",
+      "Maria Spiropulu"
+    ],
+    "dateKind": "published",
+    "doi": "",
+    "fields": [],
+    "institutions": [],
+    "keywords": [],
+    "published": "2026",
+    "source": {
+      "id": "AcrP0wGLpF",
+      "provider": "OpenReview",
+      "url": "https://openreview.net/forum?id=AcrP0wGLpF"
+    },
+    "title": "RINO: Renormalization Group Distillation with No Labels",
+    "translatedTitle": "",
+    "url": "https://openreview.net/forum?id=AcrP0wGLpF",
+    "venue": "NeurIPS 2026"
+  },
   "openreview-actskglddh": {
     "abstract": "Recently, the robotics community has amassed ever larger and more diverse datasets to train generalist policies. However, while these policies achieve strong mean performance across a variety of tasks, they often underperform on individual, specialized tasks and require further tuning on newly acquired task-specific data. Combining task-specific data with carefully curated subsets of large prior datasets via co-training can produce better specialized policies, but selecting data naively may actually harm downstream performance. To address this, we introduce DataMIL, a data selection framework built on the datamodels paradigm that reasons about data selection in an end-to-end manner, using the policy itself to identify which data points will most improve performance. Unlike standard practices that filter data using human notions of quality (e.g., based on semantic or visual similarity), DataMIL directly optimizes data selection for task success, allowing us to select data that improves the policy while dropping data that degrade it. To avoid performing expensive rollouts in the environment during selection, we introduce a surrogate loss function on task-specific data, allowing us to use DataMIL in the real world without degrading performance. We validate our approach on 60+ simulation and real-world manipulation tasks, notably showing successful data selection from the largest open collections of robot datasets (OXE); demonstrating consistent gains in success rates over prior works. Our results underscore the importance of end-to-end, performance-aware data selection for unlocking the potential of large prior datasets in robotics.",
     "abstractLabel": "原文摘要",
