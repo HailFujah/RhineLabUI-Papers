@@ -19,9 +19,9 @@
     "ICLR 2026": ">=5351 (OpenReview 10,000-result window)",
     "ICML 2026": 6341,
     "ICML 2026 PMLR": 6552,
-    "NeurIPS 2026": 7897
+    "NeurIPS 2026": 7896
   },
-  "syncedAt": "2026-12-07T08:28:36.261385+00:00",
+  "syncedAt": "2026-12-08T02:14:54.890201+00:00",
   "total": 25530,
   "year": 2026
 }
