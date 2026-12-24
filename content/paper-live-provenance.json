@@ -16,12 +16,12 @@
   "sources": {
     "ACL 2026": 2648,
     "EMNLP 2026": 3062,
-    "ICLR 2026": ">=5349 (OpenReview 10,000-result window)",
+    "ICLR 2026": ">=5348 (OpenReview 10,000-result window)",
     "ICML 2026": 6339,
     "ICML 2026 PMLR": 6552,
     "NeurIPS 2026": 7895
   },
-  "syncedAt": "2026-12-24T06:19:15.988538+00:00",
+  "syncedAt": "2026-12-24T14:02:34.619345+00:00",
   "total": 25530,
   "year": 2026
 }
